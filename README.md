@@ -33,4 +33,4 @@ QuanLyDiem_Python/
 ## 6. Thong tin tac gia
 - Ho va ten: Nguyen Van Nui
 - Ma sinh vien: 2400384
-- Lop: 
+- Lop:K48CNTT1 
