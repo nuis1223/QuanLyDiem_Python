@@ -1,0 +1,6 @@
+BAO CAO QUAN LY DIEM HOC TAP
+===================================
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 8.75
+Sinh vien dat ket qua cao nhat:
+- Tran Thi Binh (SV02): 8.75 (Gioi)
